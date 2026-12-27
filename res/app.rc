@@ -1,0 +1,10 @@
+#include <winuser.h>
+#include "version.h"
+#include "resource.h"
+
+IDI_APP ICON "ytclip.ico"
+1 RT_MANIFEST "app.manifest"
+
+#define RC_DESC "YtClip - YouTube clip downloader"
+#define RC_FILENAME "ytclip.exe"
+#include "versioninfo.rc.inc"

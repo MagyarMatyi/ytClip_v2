@@ -1,0 +1,11 @@
+#include <winuser.h>
+#include "version.h"
+#include "resource.h"
+
+IDI_APP ICON "ytclip.ico"
+1 RT_MANIFEST "app.manifest"
+IDR_APP RCDATA "../build/ytclip.exe"
+
+#define RC_DESC "YtClip Setup"
+#define RC_FILENAME "ytclip-setup.exe"
+#include "versioninfo.rc.inc"
